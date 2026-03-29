@@ -10,10 +10,10 @@ from strands.types.content import ContentBlock
 
 load_dotenv()
 
-api_key = os.getenv("OPENAI_API_KEY","ujdfhbjvdfbdf")
-azure_endpoint = os.getenv("GPT_BASE_URL","https://ujdfhbjvdfbdf.openai.azure.com/")
-api_version = os.getenv("GPT_API_VERSION","2023-05-15")
-deployment_name = os.getenv("MODEL_NAME","ujdfhbjvdfbdf")
+api_key = os.getenv("OPENAI_API_KEY")
+azure_endpoint = os.getenv("GPT_BASE_URL")
+api_version = os.getenv("GPT_API_VERSION")
+deployment_name = os.getenv("MODEL_NAME")
 
 print("API Key:", api_key)
 print("Azure Endpoint:", azure_endpoint)
